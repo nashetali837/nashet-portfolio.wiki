@@ -89,14 +89,15 @@ timeline
     2022–2026: Senior SDE, LTIMindtree
   
 ```
-Career progression (internships, SDE roles, promotions).*
+Career progression (internships, SDE roles, promotions).
 
-**Notable Achievements:**  
+Notable Achievements:
+ 
 - Led major cloud and AI architecture projects.  
-- Contributions to fintech and healthcare tech (publications on LinkedIn).  
-- (No patents or awards found in available sources.)  
+- Contributions to fintech and healthcare tech (publications on LinkedIn).
 
-**Contact & Social:**  
+Contact & Social:
+  
 - LinkedIn: [in/cloudifywithnashet](https://www.linkedin.com/in/cloudifywithnashet)  
 - X/Twitter: [@NashetKing](https://twitter.com/NashetKing)  
 - YouTube: [Cloudify_with_Nashet](https://www.youtube.com/@Cloudify_with_Nashet)  
