@@ -2,9 +2,9 @@ Welcome to Nashet's wiki!
 
 # Nashet Ali (cloudifywithnashet)
 
-**Executive Summary:** Nashet Ali is a Senior Software Development Engineer at LTIMindtree in Bangalore【70†L192-L200】. He has 8+ years of experience building cloud-native and AI-enabled systems, with previous roles at TCS and Cognizant【70†L194-L202】. Ali holds a B.Tech (Dr. APJ Abdul Kalam Technical University) and completed Harvard’s CS50 AI with Python certificate【93†L113-L121】. He is active in tech communities as an author (3000+ LinkedIn posts, 18 articles【63†L620-L625】) and speaker (e.g. Summit of Things 2023【56†L472-L476】). His work spans fintech, IoT, ML/AI, and blockchain. *Highlights:* cloud & AI architect, tech speaker, author, open-source maintainer.  
+Executive Summary: Nashet Ali is a Senior Software Development Engineer at LTIMindtree in Bangalore【70†L192-L200】. He has 8+ years of experience building cloud-native and AI-enabled systems, with previous roles at TCS and Cognizant【70†L194-L202】. Ali holds a B.Tech (Dr. APJ Abdul Kalam Technical University) and completed Harvard’s CS50 AI with Python certificate【93†L113-L121】. He is active in tech communities as an author (3000+ LinkedIn posts, 18 articles【63†L620-L625】) and speaker (e.g. Summit of Things 2023【56†L472-L476】). His work spans fintech, IoT, ML/AI, and blockchain. *Highlights:* cloud & AI architect, tech speaker, author, open-source maintainer.  
 
-**Professional Bio: Nashet Ali is a Senior Software Engineer (Lead Technical Architect since Jan 2026【93†L203-L211】) at LTIMindtree, specializing in AI and cloud solutions【93†L139-L147】. He previously served as a Senior SDE and Cloud Solutions Architect at TCS【93†L248-L257】 and as a developer at Cognizant. Ali’s education includes a B.Tech (AKTU) and certificates from IIIT Hyderabad and Harvard (CS50 AI)【93†L113-L121】. He completed internships focused on cloud/IoT research and software development【94†L19-L27】【94†L31-L33】. A prolific writer and speaker, he maintains a tech blog (Medium, Dev.to, Hashnode) and presented at conferences like *Summit of Things 2023*【55†L12-L16】【56†L472-L476】.  
+Professional Bio: Nashet Ali is a Senior Software Engineer (Lead Technical Architect since Jan 2026【93†L203-L211】) at LTIMindtree, specializing in AI and cloud solutions【93†L139-L147】. He previously served as a Senior SDE and Cloud Solutions Architect at TCS【93†L248-L257】 and as a developer at Cognizant. Ali’s education includes a B.Tech (AKTU) and certificates from IIIT Hyderabad and Harvard (CS50 AI)【93†L113-L121】. He completed internships focused on cloud/IoT research and software development【94†L19-L27】【94†L31-L33】. A prolific writer and speaker, he maintains a tech blog (Medium, Dev.to, Hashnode) and presented at conferences like *Summit of Things 2023*【55†L12-L16】【56†L472-L476】.  
 
 ## Key Projects
 
@@ -109,9 +109,9 @@ Career progression (internships, SDE roles, promotions).*
 [![YouTube](https://img.shields.io/badge/YouTube-Cloudify_red?logo=YouTube)](https://www.youtube.com/@Cloudify_with_Nashet) 
 [![Instagram](https://img.shields.io/badge/Instagram-%40nashetali-purple?logo=Instagram)](https://www.instagram.com/nashetali)
 ```
-*Hero image concept:* A banner with cloud/AI motifs and Nashet’s profile (e.g. conference talk collage).  
+Hero image concept:A banner with cloud/AI motifs and Nashet’s profile (e.g. conference talk collage).  
 
-**Project Summary Table:**  
+Project Summary Table:  
 
 | Project                                | Repo (link)                                  | Tech / Stack                                  | Status       
 
