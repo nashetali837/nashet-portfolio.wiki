@@ -133,7 +133,7 @@ Project Summary Table:
 [FutureRepo]: https://github.com/nashetali837/Cognizant-Center-for-Future-of-Work-App  
 [InsurersRepo]: https://github.com/nashetali837/Indian-Insurers-Consortium-Blockchain-Platform-  
 
-Bio:Nashet Ali is a cloud and AI architect (Lead Technical Architect at LTIMindtree) with 8+ years of experience. He has built enterprise solutions in fintech, healthcare, and e-commerce, and holds a B.Tech and AI certification from Harvard. An avid tech blogger and speaker, he shares insights on AI, cloud, and emerging tech, and contributes to open-source projects (e.g. a treasury management platform).  
+Nashet Ali is a cloud and AI architect (Lead Technical Architect at LTIMindtree) with 8+ years of experience. He has built enterprise solutions in fintech, healthcare, and e-commerce, and holds a B.Tech and AI certification from Harvard. An avid tech blogger and speaker, he shares insights on AI, cloud, and emerging tech, and contributes to open-source projects (e.g. a treasury management platform).  
 
-Sources:LinkedIn/GitHub profile and repos【70†L192-L200】【77†L419-L427】【81†L253-L261】【84†L241-L244】【88†L250-L259】; published talks and articles【56†L472-L476】【58†L52-L60】. (Internship details and demo URLs are unspecified.)
+Sources:LinkedIn/GitHub profile and repos【70†L192-L200】【77†L419-L427】【81†L253-L261】【84†L241-L244】【88†L250-L259】; published talks and articles【56†L472-L476】【58†L52-L60】.
 
